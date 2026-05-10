@@ -1,0 +1,1093 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510125701AX2YHJ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510125701H4RL79</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Aprender a resolver matemáticas digitales con autonomía y trabajo cooperativo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Matemáticas digitales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Desirée Martínez Sánchez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje para trabajar matemáticas digitales mediante el uso de herramientas TIC y el trabajo cooperativo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778410583661</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moznqsl4-gobx53ob1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqsl4-zokk04y3f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqsl4-zokk04y3f</odePageId>
+      <odeBlockId>block-1778399536665-qcrvyaqma</odeBlockId>
+      <blockName>SDA: Matemáticas digitales</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqsl4-zokk04y3f</odePageId>
+          <odeBlockId>block-1778399536665-qcrvyaqma</odeBlockId>
+          <odeIdeviceId>idevice-1778399536660-tp9khxa46</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Hola!</p>
+<p>Bienvenidos/as a este proyecto de aprendizaje donde trabajaremos las <strong>matemáticas</strong> utilizando <strong>herramientas digitales,</strong> estrategias de resolución de problemas y <strong>dinámicas cooperativas</strong>.</p>
+<p>A lo largo de las diferentes actividades aprenderemos a resolver problemas matemáticos de forma razonada, organizada y autónoma, utilizando recursos digitales que nos ayudarán a comprender mejor los procedimientos y mejorar nuestras habilidades matemáticas.</p>
+<p>Trabajaremos en equipo, asumiremos distintos roles cooperativos y elaboraremos un producto final digital en el que explicaremos paso a paso cómo resolver diferentes tipos de problemas matemáticos.</p>
+<p>¿Estáis preparados para convertiros en expertos y expertas en resolución de problemas matemáticos?</p>
+<p><img src="{{context_path}}/content/resources/mates pro.jpg" title="mates" width="268" height="280" alt="mates" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Fuente: imagen de internet (autor desconocido)<br />Uso educativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778399536660-tp9khxa46","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Hola!</p>\n<p>Bienvenidos/as a este proyecto de aprendizaje donde trabajaremos las <strong>matemáticas</strong> utilizando <strong>herramientas digitales,</strong> estrategias de resolución de problemas y <strong>dinámicas cooperativas</strong>.</p>\n<p>A lo largo de las diferentes actividades aprenderemos a resolver problemas matemáticos de forma razonada, organizada y autónoma, utilizando recursos digitales que nos ayudarán a comprender mejor los procedimientos y mejorar nuestras habilidades matemáticas.</p>\n<p>Trabajaremos en equipo, asumiremos distintos roles cooperativos y elaboraremos un producto final digital en el que explicaremos paso a paso cómo resolver diferentes tipos de problemas matemáticos.</p>\n<p>¿Estáis preparados para convertiros en expertos y expertas en resolución de problemas matemáticos?</p>\n<p><img src=\"{{context_path}}/content/resources/mates pro.jpg\" title=\"mates\" width=\"268\" height=\"280\" alt=\"mates\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Fuente: imagen de internet (autor desconocido)<br />Uso educativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqsl7-cja7oyibp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqsl7-cja7oyibp</odePageId>
+      <odeBlockId>block-1778399760528-94o588f08</odeBlockId>
+      <blockName>Matemáticas digitales</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqsl7-cja7oyibp</odePageId>
+          <odeBlockId>block-1778399760528-94o588f08</odeBlockId>
+          <odeIdeviceId>idevice-1778399760526-m05ivwltw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto está dirigido a vosotros/as (alumnos/as del 3º ciclo de Primaria) y tiene como finalidad desarrollar la autonomía en la resolución de problemas matemáticos mediante el uso guiado y progresivo de herramientas digitales y el trabajo cooperativo estructurado.</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHZ2Lb4o4/cu6tb84kv4s0zZ1zGhkXzQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHZ2Lb4o4/cu6tb84kv4s0zZ1zGhkXzQ/view?utm_content=DAHHZ2Lb4o4&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">“Aprender a resolver: matemáticas digitales con autonomía y trabajo cooperativo”</a> de Dmarsan109</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778399760526-m05ivwltw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto está dirigido a vosotros/as (alumnos/as del 3º ciclo de Primaria) y tiene como finalidad desarrollar la autonomía en la resolución de problemas matemáticos mediante el uso guiado y progresivo de herramientas digitales y el trabajo cooperativo estructurado.</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHZ2Lb4o4/cu6tb84kv4s0zZ1zGhkXzQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHZ2Lb4o4/cu6tb84kv4s0zZ1zGhkXzQ/view?utm_content=DAHHZ2Lb4o4&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">“Aprender a resolver: matemáticas digitales con autonomía y trabajo cooperativo”</a> de Dmarsan109</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqsl9-8yd1l5lqp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y ciudadania digital</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadania digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadania digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqsl9-8yd1l5lqp</odePageId>
+      <odeBlockId>block-1778399847844-d9nqutysr</odeBlockId>
+      <blockName>Protección de datos</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqsl9-8yd1l5lqp</odePageId>
+          <odeBlockId>block-1778399847844-d9nqutysr</odeBlockId>
+          <odeIdeviceId>idevice-1778399847839-ihyl46mgz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta situación de aprendizaje vais a trabajar utilizando herramientas digitales como <strong>Canva</strong> y otros recursos online. Por este motivo, es muy importante conocer cómo debemos proteger nuestros datos personales y respetar los derechos digitales de todas las personas.</p>
+<p>Para ayudarte a comprender mejor las normas de<strong> protección de datos </strong>y el uso responsable de Internet, puedes consultar la siguiente infografía:</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHwjOu7ho/dGvRkYm7ZD-YZc6N3mxT7w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHwjOu7ho/dGvRkYm7ZD-YZc6N3mxT7w/view?utm_content=DAHHwjOu7ho&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Infografía Tips de Estudio Ilustrado Colorido</a> de Dmarsan109</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778399847839-ihyl46mgz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta situación de aprendizaje vais a trabajar utilizando herramientas digitales como <strong>Canva</strong> y otros recursos online. Por este motivo, es muy importante conocer cómo debemos proteger nuestros datos personales y respetar los derechos digitales de todas las personas.</p>\n<p>Para ayudarte a comprender mejor las normas de<strong> protección de datos </strong>y el uso responsable de Internet, puedes consultar la siguiente infografía:</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHwjOu7ho/dGvRkYm7ZD-YZc6N3mxT7w/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHwjOu7ho/dGvRkYm7ZD-YZc6N3mxT7w/view?utm_content=DAHHwjOu7ho&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Infografía Tips de Estudio Ilustrado Colorido</a> de Dmarsan109</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqsla-jsknuxq2w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqsla-jsknuxq2w</odePageId>
+      <odeBlockId>block-1778400269769-19rh5ys94</odeBlockId>
+      <blockName>Canva</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqsla-jsknuxq2w</odePageId>
+          <odeBlockId>block-1778400269769-19rh5ys94</odeBlockId>
+          <odeIdeviceId>idevice-1778400269763-6ggzlgqez</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta situación de aprendizaje, vais a crear un producto final utilizando <strong>Canva.</strong> El objetivo es comunicar lo aprendido mediante un recurso visual creativo, como una presentación, una infografía o un vídeo.</p>
+<p><img src="{{context_path}}/content/resources/canva.jpg" title="canva" width="367" height="137" alt="canva" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><strong>Imagen/logo perteneciente a Canva. Utilizado bajo sus condiciones de uso educativo.</strong></p>
+<p style="text-align: center;"><strong></strong></p>
+<p><em><strong>¿Qué debe incluir vuestro producto?</strong></em></p>
+<p>Vuestro trabajo deberá contener:</p>
+<p>-Información correcta y relevante sobre los contenidos trabajados.<br />-Imágenes, iconos o elementos visuales que ayuden a comprender mejor el tema.<br />-Un diseño ordenado y fácil de leer.<br />-Una explicación clara y bien estructurada.<br /></p>
+<p><strong><em>Recomendaciones importantes:</em></strong></p>
+<p>-No copiéis las plantillas sin modificarlas; adaptadlas a vuestro contenido.<br />-Aseguraos de que la información sea clara, precisa y correcta.<br />-Revisad el trabajo antes de entregarlo para corregir posibles errores.<br />-Intentad que vuestro diseño sea original y creativo.<br /></p>
+<p><strong>Recordad: el objetivo no es solo hacer un trabajo bonito, sino demostrar lo que habéis aprendido y saber explicarlo de forma visual y comprensible.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778400269763-6ggzlgqez","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta situación de aprendizaje, vais a crear un producto final utilizando <strong>Canva.</strong> El objetivo es comunicar lo aprendido mediante un recurso visual creativo, como una presentación, una infografía o un vídeo.</p>\n<p><img src=\"{{context_path}}/content/resources/canva.jpg\" title=\"canva\" width=\"367\" height=\"137\" alt=\"canva\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><strong>Imagen/logo perteneciente a Canva. Utilizado bajo sus condiciones de uso educativo.</strong></p>\n<p style=\"text-align: center;\"><strong></strong></p>\n<p><em><strong>¿Qué debe incluir vuestro producto?</strong></em></p>\n<p>Vuestro trabajo deberá contener:</p>\n<p>-Información correcta y relevante sobre los contenidos trabajados.<br />-Imágenes, iconos o elementos visuales que ayuden a comprender mejor el tema.<br />-Un diseño ordenado y fácil de leer.<br />-Una explicación clara y bien estructurada.<br /></p>\n<p><strong><em>Recomendaciones importantes:</em></strong></p>\n<p>-No copiéis las plantillas sin modificarlas; adaptadlas a vuestro contenido.<br />-Aseguraos de que la información sea clara, precisa y correcta.<br />-Revisad el trabajo antes de entregarlo para corregir posibles errores.<br />-Intentad que vuestro diseño sea original y creativo.<br /></p>\n<p><strong>Recordad: el objetivo no es solo hacer un trabajo bonito, sino demostrar lo que habéis aprendido y saber explicarlo de forma visual y comprensible.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqslb-slwxykvat</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqslb-slwxykvat</odePageId>
+      <odeBlockId>block-1778400487027-e2wbvrre3</odeBlockId>
+      <blockName>Herramientas digitales</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqslb-slwxykvat</odePageId>
+          <odeBlockId>block-1778400487027-e2wbvrre3</odeBlockId>
+          <odeIdeviceId>idevice-1778400487023-885oq1lfi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proceso de aprendizaje, hemos seleccionado diferentes herramientas digitales para organizar y compartir recursos útiles que faciliten el desarrollo del proyecto.</p>
+<p>Estas herramientas permiten agrupar información, enlaces y materiales de forma clara y accesible, tanto para el alumnado como para el profesorado, favoreciendo así el aprendizaje autónomo y la planificación docente.</p>
+<p><em><strong>1. Curación de contenidos para el alumnado</strong></em><br />Para facilitar el uso de la herramienta Canva, se ha creado un muro digital en Padlet donde podéis encontrar:</p>
+<p>-Tutoriales básicos de Canva.<br />-Ejemplos de trabajos.<br />-Consejos para crear diseños visuales atractivos.<br />-Recursos y guías de ayuda paso a paso.</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/nsuspcii574ynwwl" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+<p><em><strong>2. Curación de contenidos para el profesorado</strong></em></p>
+<p>Para el profesorado, se ha elaborado un tablero en Symbaloo que recopila recursos útiles para la implementación del proyecto.</p>
+<p>En este espacio se incluyen:</p>
+<p>-Herramientas de creación de contenidos: Canva y Genially.<br />-Plataformas de gestión del aula: Google Classroom y Moodle Centros.<br />-Recursos educativos y bancos de contenidos: YouTube y Unsplash.<br />-Herramientas de evaluación: Kahoot! y Quizizz.</p>
+<p><iframe width="930px" height="620px" frameborder="0" noresize="noresize" src="https://www.symbaloo.com/embed/shared/AAAAAa-vgwEAA41-5ENGLQ=="></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778400487023-885oq1lfi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proceso de aprendizaje, hemos seleccionado diferentes herramientas digitales para organizar y compartir recursos útiles que faciliten el desarrollo del proyecto.</p>\n<p>Estas herramientas permiten agrupar información, enlaces y materiales de forma clara y accesible, tanto para el alumnado como para el profesorado, favoreciendo así el aprendizaje autónomo y la planificación docente.</p>\n<p><em><strong>1. Curación de contenidos para el alumnado</strong></em><br />Para facilitar el uso de la herramienta Canva, se ha creado un muro digital en Padlet donde podéis encontrar:</p>\n<p>-Tutoriales básicos de Canva.<br />-Ejemplos de trabajos.<br />-Consejos para crear diseños visuales atractivos.<br />-Recursos y guías de ayuda paso a paso.</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/nsuspcii574ynwwl\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n<p><em><strong>2. Curación de contenidos para el profesorado</strong></em></p>\n<p>Para el profesorado, se ha elaborado un tablero en Symbaloo que recopila recursos útiles para la implementación del proyecto.</p>\n<p>En este espacio se incluyen:</p>\n<p>-Herramientas de creación de contenidos: Canva y Genially.<br />-Plataformas de gestión del aula: Google Classroom y Moodle Centros.<br />-Recursos educativos y bancos de contenidos: YouTube y Unsplash.<br />-Herramientas de evaluación: Kahoot! y Quizizz.</p>\n<p><iframe width=\"930px\" height=\"620px\" frameborder=\"0\" noresize=\"noresize\" src=\"https://www.symbaloo.com/embed/shared/AAAAAa-vgwEAA41-5ENGLQ==\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqslb-nmbqgvn04</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Linea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqslb-nmbqgvn04</odePageId>
+      <odeBlockId>block-1778400683670-8bc9bv88i</odeBlockId>
+      <blockName>Actividades</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqslb-nmbqgvn04</odePageId>
+          <odeBlockId>block-1778400683670-8bc9bv88i</odeBlockId>
+          <odeIdeviceId>idevice-1778400683666-1gj753c47</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta línea temporal puedes consultar todas las fases y actividades del proyecto.</p>
+<p><br /></p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAG9XAm86JU/L0hY4tb2c0G-M7bcno0I2w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAG9XAm86JU/L0hY4tb2c0G-M7bcno0I2w/view?utm_content=DAG9XAm86JU&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">MAPA MENTAL</a> de Dmarsan109</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778400683666-1gj753c47","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta línea temporal puedes consultar todas las fases y actividades del proyecto.</p>\n<p><br /></p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 141.4286%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAG9XAm86JU/L0hY4tb2c0G-M7bcno0I2w/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAG9XAm86JU/L0hY4tb2c0G-M7bcno0I2w/view?utm_content=DAG9XAm86JU&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">MAPA MENTAL</a> de Dmarsan109</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqslc-ptalydyp1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqslc-ptalydyp1</odePageId>
+      <odeBlockId>block-1778400772538-jgxzwwns8</odeBlockId>
+      <blockName>¿Cómo os voy a evaluar?</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqslc-ptalydyp1</odePageId>
+          <odeBlockId>block-1778400772538-jgxzwwns8</odeBlockId>
+          <odeIdeviceId>idevice-1778400772536-thk3h1il4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación se realizará durante todo el proyecto para ayudaros a aprender y mejorar poco a poco.</p>
+<p><strong>¿Qué se tendrá en cuenta?</strong></p>
+<p>-La participación en las actividades.<br />-La forma de resolver y explicar los problemas matemáticos.<br />-El trabajo en equipo y la colaboración con los compañeros.<br />-La autonomía y el esfuerzo personal.<br />-El uso correcto de las herramientas digitales.<br />-La claridad al explicar cómo habéis realizado las tareas.<br /></p>
+<p>Para evaluar vuestro trabajo se utilizarán diferentes <strong>herramientas</strong>, como:</p>
+<p>-Rúbricas.<br />-Listas de comprobación.<br />-Observación directa del trabajo en clase.<br />-Autoevaluación (valorar vuestro propio trabajo).<br />-Coevaluación (valorar el trabajo entre compañeros).</p>
+<p>A continuación, se adjunta la rúbrica de evaluación que se utilizará:</p>
+<table border="1" style="width: 100.015%; height: 230.58px;">
+<tbody>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Criterio</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Inicial</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>En proceso</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Adecuado</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Excelente</strong></td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">
+<p><strong>Explicación del proceso matemático</strong></p>
+</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">No explica o es incorrecta</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Explicación incompleta</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Explicación de forma clara</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Explicación completa y justificada</td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Uso del lenguaje matemático</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"> Escaso o incorrecto<br /></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Básico</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Adecuado</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Rico y preciso</td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Organización de la presentación</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"> Desordenada<br /></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Parcialmente clara</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Clara y estructurada</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Muy clara, creativa y bien estructurada</td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Uso de herramientas digitales</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Uso mínimo o con ayuda</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"> Uso básico<br /></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Uso adecuado</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Uso avanzado y autónomo</td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong>Trabajo cooperativo</strong></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">No participa</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Participación irregular</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Participa de forma adecuada</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Participación activa y equilibrada</td>
+</tr>
+<tr style="height: 32.94px;">
+<td style="width: 19.9796%; height: 32.94px; text-align: center;"><strong> Resolución de problemas</strong><br /></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">No identifica ni resuelve</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Resuelve con ayuda constante</td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Resuelve de forma adecuada<br /></td>
+<td style="width: 19.9796%; height: 32.94px; text-align: center;">Resuelve de forma autónoma y eficaz</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Así como la diana de evaluación (autoevaluación y coevaluación):</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHH36kE5D0/hIOiMn3RJTgKY3foIgDi4A/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHH36kE5D0/hIOiMn3RJTgKY3foIgDi4A/view?utm_content=DAHH36kE5D0&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Diana de Autoevaluación Alumno</a> de Dmarsan109</p>
+<p>En definitiva, la combinación de rúbrica y diana de evaluación permite valorar tanto el producto final como el proceso de aprendizaje, favoreciendo una evaluación competencial, continua y formativa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778400772536-thk3h1il4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación se realizará durante todo el proyecto para ayudaros a aprender y mejorar poco a poco.</p>\n<p><strong>¿Qué se tendrá en cuenta?</strong></p>\n<p>-La participación en las actividades.<br />-La forma de resolver y explicar los problemas matemáticos.<br />-El trabajo en equipo y la colaboración con los compañeros.<br />-La autonomía y el esfuerzo personal.<br />-El uso correcto de las herramientas digitales.<br />-La claridad al explicar cómo habéis realizado las tareas.<br /></p>\n<p>Para evaluar vuestro trabajo se utilizarán diferentes <strong>herramientas</strong>, como:</p>\n<p>-Rúbricas.<br />-Listas de comprobación.<br />-Observación directa del trabajo en clase.<br />-Autoevaluación (valorar vuestro propio trabajo).<br />-Coevaluación (valorar el trabajo entre compañeros).</p>\n<p>A continuación, se adjunta la rúbrica de evaluación que se utilizará:</p>\n<table border=\"1\" style=\"width: 100.015%; height: 230.58px;\">\n<tbody>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Criterio</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Inicial</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>En proceso</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Adecuado</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Excelente</strong></td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">\n<p><strong>Explicación del proceso matemático</strong></p>\n</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">No explica o es incorrecta</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Explicación incompleta</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Explicación de forma clara</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Explicación completa y justificada</td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Uso del lenguaje matemático</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"> Escaso o incorrecto<br /></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Básico</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Adecuado</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Rico y preciso</td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Organización de la presentación</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"> Desordenada<br /></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Parcialmente clara</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Clara y estructurada</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Muy clara, creativa y bien estructurada</td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Uso de herramientas digitales</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Uso mínimo o con ayuda</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"> Uso básico<br /></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Uso adecuado</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Uso avanzado y autónomo</td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong>Trabajo cooperativo</strong></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">No participa</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Participación irregular</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Participa de forma adecuada</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Participación activa y equilibrada</td>\n</tr>\n<tr style=\"height: 32.94px;\">\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\"><strong> Resolución de problemas</strong><br /></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">No identifica ni resuelve</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Resuelve con ayuda constante</td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Resuelve de forma adecuada<br /></td>\n<td style=\"width: 19.9796%; height: 32.94px; text-align: center;\">Resuelve de forma autónoma y eficaz</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>Así como la diana de evaluación (autoevaluación y coevaluación):</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHH36kE5D0/hIOiMn3RJTgKY3foIgDi4A/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHH36kE5D0/hIOiMn3RJTgKY3foIgDi4A/view?utm_content=DAHH36kE5D0&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Diana de Autoevaluación Alumno</a> de Dmarsan109</p>\n<p>En definitiva, la combinación de rúbrica y diana de evaluación permite valorar tanto el producto final como el proceso de aprendizaje, favoreciendo una evaluación competencial, continua y formativa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqslc-cis166nkq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqslc-cis166nkq</odePageId>
+      <odeBlockId>block-1778403771815-rg4crufyw</odeBlockId>
+      <blockName>C.E.</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqslc-cis166nkq</odePageId>
+          <odeBlockId>block-1778403771815-rg4crufyw</odeBlockId>
+          <odeIdeviceId>idevice-1778403771812-ijkfpzh8o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado se muestran los <strong>criterios de evaluación relacionados con cada una de las actividades</strong> propuestas en la situación de aprendizaje.</p>
+<p><br />La siguiente tabla permite identificar qué se evalúa en cada tarea, así como los agrupamientos que vamos a utilizar, herramientas digitales y tiempo aproximado de la misma.</p>
+<p><a href="https://docs.google.com/document/d/1jyCiff8zg57ZNjNcxChAHZkU_WD11e9ajGmN6Lxl3GA/edit?usp=sharing" title="">https://docs.google.com/document/d/1jyCiff8zg57ZNjNcxChAHZkU_WD11e9ajGmN6Lxl3GA/edit?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778403771812-ijkfpzh8o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado se muestran los <strong>criterios de evaluación relacionados con cada una de las actividades</strong> propuestas en la situación de aprendizaje.</p>\n<p><br />La siguiente tabla permite identificar qué se evalúa en cada tarea, así como los agrupamientos que vamos a utilizar, herramientas digitales y tiempo aproximado de la misma.</p>\n<p><a href=\"https://docs.google.com/document/d/1jyCiff8zg57ZNjNcxChAHZkU_WD11e9ajGmN6Lxl3GA/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1jyCiff8zg57ZNjNcxChAHZkU_WD11e9ajGmN6Lxl3GA/edit?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moznqsld-0gha5r6hm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moznqsld-0gha5r6hm</odePageId>
+      <odeBlockId>block-1778400993744-q9rhciuq4</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moznqsld-0gha5r6hm</odePageId>
+          <odeBlockId>block-1778400993744-q9rhciuq4</odeBlockId>
+          <odeIdeviceId>idevice-1778400993741-bkinin8vs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>-<strong>Proyecto elaborado por:</strong><br />Desirée Martínez Sánchez</p>
+<p>-<strong>Título de la Situación de Aprendizaje:</strong><br />Aprender a resolver matemáticas digitales con autonomía y trabajo cooperativo.</p>
+<p>-<strong>Descripción:</strong><br />Situación de Aprendizaje dirigida al alumnado de Educación Primaria, centrada en el desarrollo de la competencia matemática, el trabajo cooperativo y el uso de herramientas digitales para la resolución de problemas y la creación de contenidos visuales.</p>
+<p>-Este recurso educativo ha sido creado con <strong>eXeLearning </strong>y se comparte bajo la <strong>licencia Creative Commons CC BY-SA 4.0.</strong></p>
+<p>-Las imágenes, recursos multimedia y herramientas digitales utilizadas pertenecen a sus respectivos autores y han sido empleadas respetando las correspondientes licencias de uso.</p>
+<p><strong>-Descarga del proyecto editable:</strong><br />Pulsa en el siguiente enlace para descargar el archivo editable del proyecto realizado con eXeLearning: </p>
+<p><a href="https://drive.google.com/uc?export=download&id=1gm9cFpHIm9cT8nITpbJe5T9LQ6EJRYmX" title="">https://drive.google.com/uc?export=download&id=1gm9cFpHIm9cT8nITpbJe5T9LQ6EJRYmX</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778400993741-bkinin8vs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>-<strong>Proyecto elaborado por:</strong><br />Desirée Martínez Sánchez</p>\n<p>-<strong>Título de la Situación de Aprendizaje:</strong><br />Aprender a resolver matemáticas digitales con autonomía y trabajo cooperativo.</p>\n<p>-<strong>Descripción:</strong><br />Situación de Aprendizaje dirigida al alumnado de Educación Primaria, centrada en el desarrollo de la competencia matemática, el trabajo cooperativo y el uso de herramientas digitales para la resolución de problemas y la creación de contenidos visuales.</p>\n<p>-Este recurso educativo ha sido creado con <strong>eXeLearning </strong>y se comparte bajo la <strong>licencia Creative Commons CC BY-SA 4.0.</strong></p>\n<p>-Las imágenes, recursos multimedia y herramientas digitales utilizadas pertenecen a sus respectivos autores y han sido empleadas respetando las correspondientes licencias de uso.</p>\n<p><strong>-Descarga del proyecto editable:</strong><br />Pulsa en el siguiente enlace para descargar el archivo editable del proyecto realizado con eXeLearning: </p>\n<p><a href=\"https://drive.google.com/uc?export=download&id=1gm9cFpHIm9cT8nITpbJe5T9LQ6EJRYmX\" title=\"\">https://drive.google.com/uc?export=download&id=1gm9cFpHIm9cT8nITpbJe5T9LQ6EJRYmX</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
